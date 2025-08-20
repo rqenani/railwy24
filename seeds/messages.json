@@ -1,0 +1,17 @@
+[
+  {
+    "sender": "admin",
+    "receiver": "global",
+    "body": "Mirë se erdhët në Qenani Chat!"
+  },
+  {
+    "sender": "robini",
+    "receiver": "global",
+    "body": "Përshëndetje të gjithëve 👋"
+  },
+  {
+    "sender": "migena",
+    "receiver": "robini",
+    "body": "Hej Robi, a punon DM? 🙂"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "username": "admin",
+    "password": "admin123",
+    "display_name": "Admin"
+  },
+  {
+    "username": "migena",
+    "password": "123456",
+    "display_name": "Migena"
+  },
+  {
+    "username": "robini",
+    "password": "123456",
+    "display_name": "Robini"
+  }
+]

@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="sq">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Qenani Chat</title>
+  <link rel="icon" href="/favicon.ico">
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <div id="app">
+    <div class="sidebar">
+      <div class="brand">
+        <img src="/static/icons/logo.png" class="logo" alt="logo"/>
+        <div class="brand-name">Qenani Chat</div>
+      </div>
+      <div id="auth">
+        <div class="auth-row">
+          <input id="username" placeholder="Username" />
+          <input id="password" type="password" placeholder="Fjalëkalimi" />
+        </div>
+        <div class="auth-actions">
+          <button id="btnSignup">Signup</button>
+          <button id="btnLogin">Login</button>
+          <button id="btnLogout" class="secondary">Logout</button>
+        </div>
+        <div class="me" id="meBox">🔒 Pa hyrë</div>
+      </div>
+      <div class="search-box">
+        <input id="searchUser" placeholder="Kërko përdorues..." />
+      </div>
+      <div class="users-head">
+        <span>Përdoruesit</span>
+        <span id="onlineCount" class="badge">0 online</span>
+      </div>
+      <ul id="usersList" class="users"></ul>
+    </div>
+    <div class="chat">
+      <div class="chat-head">
+        <div id="peerTitle">#global</div>
+        <div class="chat-actions">
+          <button id="btnGlobal">Global</button>
+          <button id="btnBeep" class="secondary">🔔 Beep test</button>
+        </div>
+      </div>
+      <div id="messages" class="messages"></div>
+      <div class="composer">
+        <input id="msg" placeholder="Shkruaj një mesazh..." />
+        <button id="send">Dërgo</button>
+      </div>
+    </div>
+  </div>
+  <audio id="beepAudio"><source src="/static/beep.wav" type="audio/wav"></audio>
+  <script src="/static/app.js"></script>
+</body>
+</html>
